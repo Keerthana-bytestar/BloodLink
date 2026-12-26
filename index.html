@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BloodLink</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    
+<header class="navbar">
+
+    <h2 class="logo">♥ BloodLink</h2>
+
+    
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+
+    <a href="login.html" id="loginLink">Login</a>
+    <a href="signup.html" id="signupLink">Sign Up</a>
+
+    <button id="profileButton" style="display: none;" type="button">
+        <span id="navUserName">Profile</span>
+    </button>
+</nav>
+
+<div id="profileModal" class="modal">
+    <div class="modal-content">
+        <button type="button" id="closeProfile">✕</button>
+
+        <h2>My Profile</h2>
+
+        <p><strong>Name:</strong> <span id="profileName"></span></p>
+        <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+
+        <button type="button" id="logoutButton" class="primary-btn">
+            Logout
+        </button>
+    </div>
+</div>
+
+
+</header>
+
+
+    <!-- Main Section -->
+    <main>
+
+        <section class="hero">
+            <h1>Your blood is someone else's lifeline..</h1>
+
+            <p>
+                Connecting blood donors, patients
+                and emergency volunteers.
+            </p>
+
+            
+<button class="primary-btn" id="openFindDonor">Find a Donor</button>
+
+<button class="secondary-btn" id="openRegistration">Become a Donor</button>
+
+        </section>
+
+        <!-- Services Section -->
+        <section class="services">
+
+            <h2>How Can We Help You?</h2>
+
+            <div class="service-box">
+                <h3>Find Donors</h3>
+                <p>Search for nearby blood donors.</p>
+            </div>
+
+            <div class="service-box">
+    <h3>Emergency Request</h3>
+    <p>Request blood during emergencies.</p>
+    <button class="primary-btn" id="openEmergency">
+        Request Blood
+    </button>
+</div>
+
+            <div class="service-box">
+                <h3>Become a Donor</h3>
+                <p>Register yourself as a blood donor.</p>
+            </div>
+
+            <div class="service-box">
+    <h3>Volunteer</h3>
+    <p>Help coordinate emergency requests.</p>
+    <button class="primary-btn" id="openVolunteer">
+        Join as Volunteer
+    </button>
+</div>
+        </main>
+
+    <!-- Footer -->
+    <footer>
+        <p> Not All Heroes Wear Capes, Some Just Donate Blood.. </p>
+    </footer>
+
+<div class="registration-modal" id="registrationModal">
+    <div class="registration-box">
+        <h2>Become a Blood Donor</h2>
+        
+<form id="donorForm">
+
+    <label for="donorName">Full Name</label>
+    <input type="text" id="donorName"
+        placeholder="Enter your full name" required>
+
+    <label for="donorEmail">Email Address</label>
+    <input type="email" id="donorEmail"
+        placeholder="Enter your email" required>
+
+    <label for="donorPhone">Phone Number</label>
+    <input type="tel" id="donorPhone"
+        placeholder="Enter your phone number" required>
+
+    <label for="donorBloodGroup">Blood Group</label>
+    <select id="donorBloodGroup" required>
+        <option value="">Select Blood Group</option>
+        <option value="A+">A+</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B-">B-</option>
+        <option value="AB+">AB+</option>
+        <option value="AB-">AB-</option>
+        <option value="O+">O+</option>
+        <option value="O-">O-</option>
+    </select>
+
+    <label for="donorCity">City</label>
+    <input type="text" id="donorCity"
+        placeholder="Enter your city" required>
+
+    <button type="submit">Register as Donor</button>
+    <button type="button" id="closeRegistration">✕</button>
+
+</form>
+
+    </div>
+</div>
+
+<div class="find-donor-modal" id="findDonorModal">
+
+    <div class="find-donor-box">
+
+        <h2>Find a Blood Donor</h2>
+
+        <button type="button" id="closeFindDonor">✕</button>
+
+        <form id="findDonorForm">
+
+            <label for="searchBloodGroup">Select Blood Group</label>
+
+            <select id="searchBloodGroup" required>
+                <option value="">Choose Blood Group</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+            </select>
+
+            <label for="searchCity">Enter City</label>
+
+            <input
+                type="text"
+                id="searchCity"
+                placeholder="Enter your city"
+                required
+            >
+
+            <button type="submit" class="primary-btn" id="searchDonors">
+                Search Donors
+            </button>
+
+        </form>
+<div id="donorResults"></div>
+    </div>
+
+</div>
+<div class="emergency-modal" id="emergencyModal">
+    <div class="emergency-box">
+        <h2>Emergency Blood Request</h2>
+
+        <button type="button" id="closeEmergency">✕</button>
+
+       
+<form id="emergencyForm">
+
+    <label for="patientName">Patient Name</label>
+    <input type="text" id="patientName"
+        placeholder="Enter patient name" required>
+
+    <label for="requiredBloodGroup">Blood Group Required</label>
+    <select id="requiredBloodGroup" required>
+        <option value="">Select Blood Group</option>
+        <option value="A+">A+</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B-">B-</option>
+        <option value="AB+">AB+</option>
+        <option value="AB-">AB-</option>
+        <option value="O+">O+</option>
+        <option value="O-">O-</option>
+    </select>
+
+    <label for="hospitalName">Hospital Name</label>
+    <input type="text" id="hospitalName"
+        placeholder="Enter hospital name" required>
+
+    <label for="emergencyCity">City</label>
+    <input type="text" id="emergencyCity"
+        placeholder="Enter city" required>
+
+    <label for="emergencyPhone">Contact Number</label>
+    <input type="tel" id="emergencyPhone"
+        placeholder="Enter contact number" required>
+
+    <button type="submit" class="primary-btn">
+        Submit Emergency Request
+    </button>
+
+</form>
+
+    </div>
+</div>
+<!-- Volunteer Registration Popup -->
+<div class="volunteer-modal" id="volunteerModal">
+    <div class="volunteer-box">
+
+        <h2>Join as a Volunteer</h2>
+
+        <button type="button" id="closeVolunteer">✕</button>
+
+        
+<form id="volunteerForm">
+
+    <label for="volunteerName">Full Name</label>
+    <input type="text" id="volunteerName" placeholder="Enter your full name" required>
+
+    <label for="volunteerEmail">Email Address</label>
+    <input type="email" id="volunteerEmail" placeholder="Enter your email" required>
+
+    <label for="volunteerPhone">Phone Number</label>
+    <input type="tel" id="volunteerPhone" placeholder="Enter your phone number" required>
+
+    <label for="volunteerCity">City</label>
+    <input type="text" id="volunteerCity" placeholder="Enter your city" required>
+
+    <label for="volunteerRole">How would you like to help?</label>
+    <select id="volunteerRole" required>
+        <option value="">Choose an option</option>
+        <option value="Coordinate blood requests">Coordinate blood requests</option>
+        <option value="Connect donors with patients">Connect donors with patients</option>
+        <option value="Organise blood donation camps">Organise blood donation camps</option>
+    </select>
+
+    <button type="submit" class="primary-btn">
+        Register as Volunteer
+    </button>
+
+</form>
+
+    </div>
+</div>
+<script src="script.js"></script>
+<script type="module" src="donors.js"></script>
+<script type="module" src="findDonors.js"></script>
+<script type="module" src="emergency.js"></script>
+<script type="module" src="volunteers.js"></script>
+<script type="module" src="profile.js"></script>
+</body>
+</html>

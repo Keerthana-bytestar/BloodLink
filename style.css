@@ -1,0 +1,560 @@
+
+body {
+    background-color: #fff5f5;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #c62828;
+    font-size: 40px;
+}
+
+p {
+    color: #444444;
+    font-size: 18px;
+}
+
+/* Service Section */
+
+/* Service Section */
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    text-align: center;
+    padding: 30px;
+}
+
+.service-box {
+    background-color: rgb(232, 222, 222);
+    border: 1px solid #31472b;
+    border-radius: 10px;
+    padding: 20px;
+    width: 220px;
+    min-height: 220px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.service-box h3 {
+    color: #c62828;
+}
+
+.service-box p {
+    color: #444444;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #a23434;
+    padding: 15px 30px;
+}
+
+.logo {
+    color: white;
+    margin: 0;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Hero Buttons */
+
+.primary-btn {
+    background-color: #c62828;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.secondary-btn {
+    background-color: white;
+    color: #c62828;
+    border: 2px solid #c62828;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Button Hover Effect */
+
+.primary-btn:hover {
+    background-color: #8e0000;
+}
+
+.secondary-btn:hover {
+    background-color: #c62828;
+    color: white;
+}
+
+/* Service Card Hover Effect */
+
+
+
+.service-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.registration-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.registration-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+    max-height: 85vh;
+overflow-y: auto;
+}
+
+.registration-box h2 {
+    color: #c62828;
+    text-align: center;
+}
+
+.registration-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.registration-box input,
+.registration-box select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#closeRegistration {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: none;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+.find-donor {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #fff0f0;
+}
+
+.find-donor h2 {
+    color: #c62828;
+    font-size: 30px;
+}
+
+.find-donor p {
+    margin-bottom: 25px;
+}
+
+.find-donor label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.find-donor input,
+.find-donor select {
+    width: 250px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+.find-donor-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.find-donor-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+}
+
+.find-donor-box h2 {
+    color: #c62828;
+    text-align: center;
+}
+#closeFindDonor {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: none;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+.find-donor-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.find-donor-box label {
+    font-weight: bold;
+    color: #333;
+}
+
+.find-donor-box input,
+.find-donor-box select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+.find-donor-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+/* Donor Results */
+#donorResults {
+    margin-top: 20px;
+}
+
+#donorResults h3 {
+    color: #c62828;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.donor-card {
+    background-color: #fff5f5;
+    border: 1px solid #e0b4b4;
+    border-left: 5px solid #c62828;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 12px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.donor-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+.donor-card h4 {
+    margin: 0 0 10px;
+    color: #333;
+}
+
+.donor-card p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+.call-btn {
+    background-color: #c62828;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.call-btn:hover {
+    background-color: #8e0000;
+}
+/* Emergency Request Popup */
+.emergency-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.emergency-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.emergency-box h2 {
+    color: #c62828;
+    text-align: center;
+}
+
+.emergency-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.emergency-box label {
+    font-weight: bold;
+}
+
+.emergency-box input,
+.emergency-box select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#closeEmergency {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: none;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+.service-box .primary-btn {
+    margin-top: 10px;
+    padding: 10px 20px;
+}
+.services {
+    flex-direction: row;
+}
+
+.services > h2 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+}
+/* Volunteer Registration Popup */
+
+.volunteer-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.volunteer-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.volunteer-box h2 {
+    color: #c62828;
+    text-align: center;
+}
+
+.volunteer-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.volunteer-box label {
+    font-weight: bold;
+}
+
+.volunteer-box input,
+.volunteer-box select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#closeVolunteer {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: none;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+/* Login and Signup Pages */
+
+.auth-container {
+    background: white;
+    width: 90%;
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+.auth-container h1 {
+    color: #c62828;
+    font-size: 30px;
+    text-align: center;
+}
+
+.auth-container p {
+    text-align: center;
+    font-size: 15px;
+}
+
+.auth-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.auth-container label {
+    font-weight: bold;
+    text-align: left;
+}
+
+.auth-container input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.auth-container a {
+    color: #c62828;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
+
+.auth-container .primary-btn {
+    margin-top: 10px;
+}
+
+/* Profile Popup Styling */
+#profileModal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+#profileModal .modal-content {
+    background: white;
+    color: #333;
+    width: 350px;
+    max-width: 90%;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+#profileModal h2 {
+    color: #c62828;
+    margin-bottom: 20px;
+}
+
+#profileModal p {
+    margin: 15px 0;
+    color: #444;
+}
+
+#profileButton {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#profileModal .modal-content {
+    position: relative;
+}
+
+#profileModal #closeProfile {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f1f1;
+    color: #333;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
